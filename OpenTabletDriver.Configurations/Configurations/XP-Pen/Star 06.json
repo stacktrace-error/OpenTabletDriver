@@ -13,7 +13,11 @@
     },
     "AuxiliaryButtons": {
       "ButtonCount": 6
-    }
+    },
+    "Wheels":{
+      "RelativeWheelSteps": 24,
+      "ButtonCount": 0
+    },
   },
   "DigitizerIdentifiers": [
     {
