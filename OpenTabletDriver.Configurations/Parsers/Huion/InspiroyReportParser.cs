@@ -1,5 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 using OpenTabletDriver.Configurations.Parsers.UCLogic;
+using OpenTabletDriver.Plugin;
 using OpenTabletDriver.Plugin.Tablet;
 
 namespace OpenTabletDriver.Configurations.Parsers.Huion
@@ -9,6 +10,7 @@ namespace OpenTabletDriver.Configurations.Parsers.Huion
     {
         public IDeviceReport Parse(byte[] data)
         {
+            //Log.Debug("shiiiii", data[1].ToString());
             switch (data[1])
             {
                 case 0xe0:
